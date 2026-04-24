@@ -1,0 +1,35 @@
+.upload-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.upload-card {
+  width: 400px;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+
+  label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  input[type="file"] {
+    width: 100%;
+  }
+}
+
+.full-width {
+  width: 100%;
+}
+
+.message {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #2e7d32; // hijau (success feel)
+}

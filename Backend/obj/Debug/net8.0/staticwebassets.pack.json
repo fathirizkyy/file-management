@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\0b98f6c1-2417-401c-b91b-031a9b08e990.jpg",
+      "PackagePath": "staticwebassets\\uploads\\0b98f6c1-2417-401c-b91b-031a9b08e990.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\20ba2959-2892-4850-9e1d-b1c1bb2f5030.jpg",
+      "PackagePath": "staticwebassets\\uploads\\20ba2959-2892-4850-9e1d-b1c1bb2f5030.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\4fb209b1-246b-4eb6-a462-26ee6ccf81f9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\4fb209b1-246b-4eb6-a462-26ee6ccf81f9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\790f7a73-8ab6-44ea-b2d9-a271f859af68.jpg",
+      "PackagePath": "staticwebassets\\uploads\\790f7a73-8ab6-44ea-b2d9-a271f859af68.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\c6dc8061-c667-4e8b-baaa-9d5cd6eff0ff.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c6dc8061-c667-4e8b-baaa-9d5cd6eff0ff.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nanda Fathi Rizky\\Documents\\fullstack\\file-management-system\\Backend\\wwwroot\\uploads\\fdcbbb8b-2999-4a57-95e3-ad5731963eab.jpg",
+      "PackagePath": "staticwebassets\\uploads\\fdcbbb8b-2999-4a57-95e3-ad5731963eab.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Backend.props",
+      "PackagePath": "build\\Backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Backend.props",
+      "PackagePath": "buildMultiTargeting\\Backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Backend.props",
+      "PackagePath": "buildTransitive\\Backend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

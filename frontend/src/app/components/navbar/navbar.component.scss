@@ -1,0 +1,45 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Spacer */
+.spacer {
+  flex: 1;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+/* Link Style */
+.nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Active Route */
+.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 500;
+}

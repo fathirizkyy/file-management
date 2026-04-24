@@ -1,0 +1,76 @@
+.dashboard-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ========================= */
+/* SEARCH */
+/* ========================= */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  .search-field {
+    flex: 1;
+  }
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+
+  .card {
+    padding: 15px;
+    border-radius: 12px;
+
+    .card-title {
+      font-size: 14px;
+      color: gray;
+    }
+
+    .card-value {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+  }
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+.table-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+
+  table {
+    width: 100%;
+  }
+}
+
+/* ========================= */
+/* PAGINATION */
+/* ========================= */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* ========================= */
+/* LOADING */
+/* ========================= */
+.loading {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}

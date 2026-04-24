@@ -1,0 +1,39 @@
+<div class="upload-container">
+  <mat-card class="upload-card">
+    <mat-card-title>Upload File</mat-card-title>
+
+    <mat-card-content>
+      <!-- File Input -->
+      <div class="form-group">
+        <label>Pilih File</label>
+        <input type="file" (change)="onFileSelected($event)" />
+      </div>
+
+      <!-- Description -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Deskripsi File</mat-label>
+        <input
+          matInput
+          [(ngModel)]="fileDescription"
+          placeholder="Masukkan deskripsi..."
+        />
+      </mat-form-field>
+
+      <!-- Message -->
+      <div class="message" *ngIf="message">
+        {{ message }}
+      </div>
+    </mat-card-content>
+
+    <mat-card-actions align="end">
+      <button
+        mat-raised-button
+        color="primary"
+        (click)="onSubmit()"
+        [disabled]="isLoading"
+      >
+        {{ isLoading ? "Uploading..." : "Upload" }}
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>
